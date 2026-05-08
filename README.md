@@ -15,8 +15,6 @@
 - [Methodology](#methodology)
 - [Cluster Profiles](#cluster-profiles)
 - [Key Findings](#key-findings)
-- [Repository Structure](#repository-structure)
-- [How to Run](#how-to-run)
 
 ---
 
@@ -97,31 +95,3 @@ Raw Data → EDA → Feature Engineering → Scaling → Elbow Method → K-Mean
 - The elbow curve showed diminishing returns beyond **6 clusters**, balancing granularity with interpretability
 
 ---
-
-## Repository Structure
-
-```
-credit-card-segmentation/
-│
-├── Mission745Solutions.ipynb    # Full analysis notebook
-├── customer_segmentation.csv    # Source dataset
-└── README.md
-```
-
----
-
-## How to Run
-
-### Prerequisites
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-### Clone and launch
-```bash
-git clone https://github.com/<your-username>/credit-card-segmentation.git
-cd credit-card-segmentation
-jupyter notebook Mission745Solutions.ipynb
-```
-
-Run cells top to bottom to reproduce all visualisations and cluster results.
